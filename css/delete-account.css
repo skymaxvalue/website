@@ -1,0 +1,47 @@
+.delete-page {
+  min-height: 100vh;
+  margin: 0;
+  color: #e9edf6;
+  background: #030711;
+}
+
+.delete-main {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(5.75rem, 8vw, 7.5rem) 0 4rem;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(35, 224, 111, .09), transparent 34rem),
+    radial-gradient(ellipse at 92% 18%, rgba(117, 83, 255, .11), transparent 30rem),
+    #030711;
+}
+
+.delete-container { width: min(100% - 2rem, 1180px); margin-inline: auto; }
+.delete-heading { max-width: 850px; margin: 0 0 1.4rem; padding-bottom: 1.4rem; }
+.delete-eyebrow { display: inline-block; margin-bottom: .8rem; color: #23e06f; font-size: .82rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+.delete-heading h1 { margin: 0 0 .75rem; color: #fff; font-size: clamp(2.4rem, 5.5vw, 4rem); font-weight: 800; letter-spacing: -.045em; line-height: 1.05; }
+.delete-heading h1 span { color: #23e06f; }
+.delete-meta { margin: 0; color: rgba(220,229,245,.68); font-size: .98rem; }
+.delete-intro { max-width: 760px; margin: 0 0 1.5rem; color: rgba(220,229,245,.82); line-height: 1.7; }
+.delete-layout { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 1.25rem; align-items: start; }
+.delete-content, .delete-aside { min-width: 0; padding: clamp(1.25rem, 4vw, 2.5rem); border: 1px solid rgba(135,153,190,.2); border-radius: 1.15rem; background: linear-gradient(145deg, rgba(12,20,37,.96), rgba(5,11,23,.96)); box-shadow: 0 24px 70px rgba(0,0,0,.24); }
+.delete-content section + section { margin-top: 2rem; padding-top: 1.8rem; border-top: 1px solid rgba(220,229,245,.12); }
+.delete-content h2 { display: flex; align-items: flex-start; gap: .65rem; margin: 0 0 1rem; color: #fff; font-size: clamp(1.3rem, 3vw, 1.75rem); font-weight: 800; line-height: 1.25; }
+.delete-content h2::before { content: ''; flex: 0 0 4px; width: 4px; min-height: 1.35em; border-radius: 4px; background: #23e06f; }
+.delete-content p, .delete-content li, .delete-aside p { color: rgba(225,232,245,.84); font-size: 1rem; line-height: 1.75; }
+.delete-content p { margin-bottom: .85rem; }
+.delete-content ul, .delete-content ol { margin: .6rem 0 1rem; padding-left: 1.35rem; }
+.delete-content li + li { margin-top: .35rem; }
+.delete-content a, .delete-aside a { color: #23e06f; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.delete-content a:hover, .delete-aside a:hover { color: #8df0b4; }
+.delete-callout { margin: 1rem 0; padding: .9rem 1rem; border: 1px solid rgba(35,224,111,.22); border-left: 4px solid #23e06f; border-radius: .6rem; background: rgba(35,224,111,.07); color: rgba(225,232,245,.84); line-height: 1.6; }
+.delete-aside { position: sticky; top: 6.5rem; padding: 1.25rem; }
+.delete-aside h2 { margin: 0 0 .85rem; color: #fff; font-size: 1.15rem; font-weight: 800; }
+.delete-aside p { margin-bottom: .8rem; font-size: .94rem; line-height: 1.6; }
+.delete-aside p:last-child { margin-bottom: 0; }
+.delete-back { display: inline-flex; margin-top: 1.5rem; color: #23e06f; font-weight: 700; text-decoration: none; }
+.delete-back:hover { color: #8df0b4; }
+.delete-content a:focus-visible, .delete-aside a:focus-visible, .delete-back:focus-visible { outline: 2px solid #23e06f; outline-offset: 3px; border-radius: 4px; }
+@media (max-width: 900px) { .delete-layout { grid-template-columns: 1fr; } .delete-aside { position: static; } }
+@media (max-width: 575.98px) { .delete-main { padding: 6rem 0 3rem; } .delete-container { width: min(100% - 1.1rem, 1180px); } .delete-content, .delete-aside { border-radius: .9rem; } .delete-content p, .delete-content li { font-size: .96rem; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+@media print { .delete-page, .delete-main { background: #fff !important; color: #111 !important; } .delete-heading h1, .delete-content, .delete-aside { color: #111 !important; background: #fff !important; box-shadow: none !important; border: 1px solid #bbb !important; } .delete-content h2, .delete-aside h2, .delete-content p, .delete-content li, .delete-aside p, .delete-meta { color: #222 !important; } #navbar-container, #footer-container, .delete-back { display: none !important; } a { color: #111 !important; text-decoration: underline !important; } .delete-layout { display: block; } }
